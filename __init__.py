@@ -1,3 +1,4 @@
+from .codex_image import GPTImgCodexGenerate
 from .gpt_img_node import (
     GPTImgAPIEdit,
     GPTImgAPIGenerate,
@@ -11,6 +12,7 @@ from .gpt_img_node import (
 
 
 NODE_CLASS_MAPPINGS = {
+    "GPTImgCodexGenerate": GPTImgCodexGenerate,
     "GPTImgOAuthLLM": GPTImgOAuthLLM,
     "GPTImgOAuthGenerate": GPTImgOAuthGenerate,
     "GPTImgOAuthGenerateAdvanced": GPTImgOAuthGenerateAdvanced,
@@ -22,6 +24,7 @@ NODE_CLASS_MAPPINGS = {
 }
 
 NODE_DISPLAY_NAME_MAPPINGS = {
+    "GPTImgCodexGenerate": "GPT img Codex Generate",
     "GPTImgOAuthLLM": "GPT img OAuth ChatGPT LLM",
     "GPTImgOAuthGenerate": "GPT img OAuth Generate",
     "GPTImgOAuthGenerateAdvanced": "GPT img OAuth Generate Advanced",

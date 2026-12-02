@@ -8,6 +8,10 @@ through either OpenAI API keys or Codex/ChatGPT OAuth.
 This node pack is ComfyUI-only. It does not run a separate web UI, Express API,
 gallery, session store, or local database.
 
+## Generate through Codex CLI
+
+This fork adds **GPT img Codex Generate**. Sign in with `codex login` using your ChatGPT account and connect the node's `IMAGE` output to **Save Image**. Enter a description and run the workflow. The node uses the CLI's built-in image generation and default model. It reads the PNG created for that specific turn. The original PNG also remains under the Codex `generated_images` directory. Tested with Codex CLI 0.173.0 on macOS. Your account must have image generation available in Codex.
+
 ## Nodes
 
 - `GPT img OAuth Generate`
